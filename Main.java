@@ -48,10 +48,10 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         Carta carta = baraja.arriba();
         usuario.anyadir(carta);
-        System.out.print(carta);
+        System.out.println(carta);
         Carta carta1 = baraja.arriba();
         usuario.anyadir(carta1);
-        System.out.print(carta1);
+        System.out.println(carta1);
 
         if (carta.getNumero() == 1 || carta1.getNumero() == 1) {
             if (carta.getNumero()==1&&carta1.getNumero()==1) {
