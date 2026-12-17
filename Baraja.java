@@ -47,64 +47,13 @@ public class Baraja {
 
     @Override
     public String toString() {
+        StringBuilder texto = new StringBuilder();
         for (int i = 0; i < cantidad; i++) {
-            switch (array[i].getNumero()) {
-                case 1:
-                    if (array[i].getPalo()== Carta.Palo.PICAS) {
-                        System.out.println("A♠");
-                    } else if (array[i].getPalo()== Carta.Palo.CORAZONES) {
-                        System.out.println("A♥");
-                    } else if (array[i].getPalo()== Carta.Palo.DIAMANTES) {
-                        System.out.println("A♦");
-                    } else if (array[i].getPalo()== Carta.Palo.TREBOLES) {
-                        System.out.println("A♣");
-                    }
-                    break;
-                case 11:
-                    if (array[i].getPalo()== Carta.Palo.PICAS) {
-                        System.out.println("J♠");
-                    } else if (array[i].getPalo()== Carta.Palo.CORAZONES) {
-                        System.out.println("J♥");
-                    } else if (array[i].getPalo()== Carta.Palo.DIAMANTES) {
-                        System.out.println("J♦");
-                    } else if (array[i].getPalo()== Carta.Palo.TREBOLES) {
-                        System.out.println("J♣");
-                    }
-                    break;
-                case 12:
-                    if (array[i].getPalo()== Carta.Palo.PICAS) {
-                        System.out.println("Q♠");
-                    } else if (array[i].getPalo()== Carta.Palo.CORAZONES) {
-                        System.out.println("Q♥");
-                    } else if (array[i].getPalo()== Carta.Palo.DIAMANTES) {
-                        System.out.println("Q♦");
-                    } else if (array[i].getPalo()== Carta.Palo.TREBOLES) {
-                        System.out.println("Q♣");
-                    }
-                    break;
-                case 13:
-                    if (array[i].getPalo()== Carta.Palo.PICAS) {
-                        System.out.println("K♠");
-                    } else if (array[i].getPalo()== Carta.Palo.CORAZONES) {
-                        System.out.println("K♥");
-                    } else if (array[i].getPalo()== Carta.Palo.DIAMANTES) {
-                        System.out.println("K♦");
-                    } else if (array[i].getPalo()== Carta.Palo.TREBOLES) {
-                        System.out.println("K♣");
-                    }
-                    break;
-                default:
-                    if (array[i].getPalo()== Carta.Palo.PICAS) {
-                        System.out.println(array[i].getNumero()+"♠");
-                    } else if (array[i].getPalo()== Carta.Palo.CORAZONES) {
-                        System.out.println(array[i].getNumero()+"♥");
-                    } else if (array[i].getPalo()== Carta.Palo.DIAMANTES) {
-                        System.out.println(array[i].getNumero()+"♦");
-                    } else if (array[i].getPalo()== Carta.Palo.TREBOLES) {
-                        System.out.println(array[i].getNumero()+"♣");
-                    }
+            if (i > 0) {
+                texto.append(' ');
             }
+            texto.append(array[i]);
         }
-        return "";
+        return texto.toString();
     }
 }
