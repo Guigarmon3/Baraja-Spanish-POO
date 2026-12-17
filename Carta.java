@@ -22,62 +22,42 @@ public class Carta {
 
     @Override
     public String toString() {
+        String valor;
         switch (numero) {
             case 1:
-                if (palo== Palo.PICAS) {
-                    System.out.println("A♠");
-                } else if (palo== Palo.CORAZONES) {
-                    System.out.println("A♥");
-                } else if (palo== Palo.DIAMANTES) {
-                    System.out.println("A♦");
-                } else if (palo== Palo.TREBOLES) {
-                    System.out.println("A♣");
-                }
+                valor = "A";
                 break;
             case 11:
-                if (palo== Palo.PICAS) {
-                    System.out.println("J♠");
-                } else if (palo== Palo.CORAZONES) {
-                    System.out.println("J♥");
-                } else if (palo== Palo.DIAMANTES) {
-                    System.out.println("J♦");
-                } else if (palo== Palo.TREBOLES) {
-                    System.out.println("J♣");
-                }
+                valor = "J";
                 break;
             case 12:
-                if (palo== Palo.PICAS) {
-                    System.out.println("Q♠");
-                } else if (palo== Palo.CORAZONES) {
-                    System.out.println("Q♥");
-                } else if (palo== Palo.DIAMANTES) {
-                    System.out.println("Q♦");
-                } else if (palo== Palo.TREBOLES) {
-                    System.out.println("Q♣");
-                }
+                valor = "Q";
                 break;
             case 13:
-                if (palo== Palo.PICAS) {
-                    System.out.println("K♠");
-                } else if (palo== Palo.CORAZONES) {
-                    System.out.println("K♥");
-                } else if (palo== Palo.DIAMANTES) {
-                    System.out.println("K♦");
-                } else if (palo== Palo.TREBOLES) {
-                    System.out.println("K♣");
-                }
+                valor = "K";
                 break;
             default:
-                if (palo== Palo.PICAS) {
-                    System.out.println(numero+"♠");
-                } else if (palo== Palo.CORAZONES) {
-                    System.out.println(numero+"♥");
-                } else if (palo== Palo.DIAMANTES) {
-                    System.out.println(numero+"♦");
-                } else if (palo== Palo.TREBOLES) {
-                    System.out.println(numero+"♣");
-                }
+                valor = String.valueOf(numero);
         }
-        return "";
+
+        String simbolo;
+        switch (palo) {
+            case PICAS:
+                simbolo = "♠";
+                break;
+            case CORAZONES:
+                simbolo = "♥";
+                break;
+            case DIAMANTES:
+                simbolo = "♦";
+                break;
+            case TREBOLES:
+                simbolo = "♣";
+                break;
+            default:
+                simbolo = "";
+        }
+
+        return valor + simbolo;
     }
 }
